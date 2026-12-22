@@ -1,0 +1,68 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# venv
+.venv/
+venv/
+env/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# dev tools
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# local data
+/data/
+*.parquet
+*.csv
+*.json.gz
+*.duckdb
+*.duckdb.wal
+
+# terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+
+# Airflow
+airflow.db
+airflow.cfg
+/logs/
+
+# AWS
+.aws-sam/
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
